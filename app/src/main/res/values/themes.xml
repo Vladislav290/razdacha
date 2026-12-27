@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="icon_back">#141C3A</color>
+    <style name="Theme.Razdacha" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/icon_back</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowSplashScreenBackground">@color/icon_back</item>
+    </style>
+</resources>

@@ -1,9 +1,9 @@
 # Раздача
 
 <p align="center">
-<img src="1-home.png" width="31%" alt="">
-<img src="5-pair.png" width="31%" alt="">
-<img src="4-settings.png" width="31%" alt="">
+<img src="docs/1-home.png" width="31%" alt="">
+<img src="docs/5-pair.png" width="31%" alt="">
+<img src="docs/4-settings.png" width="31%" alt="">
 </p>
 
 Включает точку доступа на другом твоём телефоне, не доставая его из сумки.
